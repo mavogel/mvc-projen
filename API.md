@@ -4,6 +4,8 @@
 
 ### MvcCdkConstructLibrary <a name="MvcCdkConstructLibrary" id="@mavogel/mvc-projen.MvcCdkConstructLibrary"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 TypeScript library.
 
 #### Initializers <a name="Initializers" id="@mavogel/mvc-projen.MvcCdkConstructLibrary.Initializer"></a>
